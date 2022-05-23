@@ -61,7 +61,7 @@ Il Product Backlog è visualizzabile a questa [pagina](https://docs.google.com/s
 ![Burndown chart](https://i.imgur.com/Kv4Sjdz.png)
 
 ## Test cases
-La tabella dei test cases è visualizzabile a questa [pagina](https://docs.google.com/spreadsheets/d/1rxfZL9SCCHMGERWI_VLZwN2qIivPXWhAWAuUwU1Pw1k/edit#gid=0) nel terzo foglio.
+La tabella dei test cases è visualizzabile a questa [pagina](https://docs.google.com/spreadsheets/d/1rxfZL9SCCHMGERWI_VLZwN2qIivPXWhAWAuUwU1Pw1k/edit#gid=1713160083) nel terzo foglio.
 
 ## Sprint review
 Durante questo meeting abbiamo discusso i risultati ottenuti e li abbiamo condivisi con il gruppo verificando la completezza nell’implementazione delle diverse user stories. La web app è stata utilizzata da tutti i componenti del gruppo per verificarne la correttezza. Di conseguenza abbiamo ridefinito gli ultimi aspetti da migliorare per consegnare un prodotto “potentially shippable”
