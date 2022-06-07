@@ -106,10 +106,19 @@ Abbiamo realizzato che l’aggiunta dei token ha impiegato un quantitativo non i
 Anche il testing è risultato inizialmente un po’ insidioso in quanto ci siamo accorti che richiedeva un’implementazione delle API differente dal modo in cui le avevamo implementate.
 Riguardo alle metodologie Agile, tutti i componenti del gruppo hanno avuto modo di esporre le proprie opinioni e idee senza essere giudicati, ci siamo riuniti giornalmente per i daily scrum e abbiamo utilizzato la Divents board. La pianificazione è stata seguita correttamente e la documentazione delle API è stata aggiornata.
 
+
+# Sezione finale
+## CI/CD
+Abbiamo provato ad implementare una strategia di Continuous Delivery per la nostra applicazione. La struttura della repository però non ci ha permesso di implementarla con successo in quanto Heroku richiedeva che il file package.json fosse nella directory principale. Noi, avendo nella root directory una divisione tra backend e frontend, non potevamo usufruire di questa opzione. La soluzione che abbiamo quindi trovato è stata quella di creare una repository all’interno della cartella divents_server che puntasse direttamente alla repo di heroku. Una volta che viene eseguito il push a questa repo, Heroku si occupa di compilare e ricaricare l’applicazione sul server. 
+Anche per quanto riguarda la Continuous Integration abbiamo riscontrato difficoltà. Heroku offre un servizio di CI ma non siamo riusciti ad implementarlo in tempo date le nostre conoscenze limitate. 
+
+## Diagramma infrastrutturale
 ![Diagramma infrastrutturale](https://i.imgur.com/oCkLIXUh.jpg)
+
+## Stack tecnologico utilizzato
 ![Stack tecnologico](https://i.imgur.com/zUTiljQh.jpg)
 
-##Conclusioni
+## Conclusioni
 Ci riteniamo soddisfatti di quanto prodotto seppur non del tutto completo come immaginato prima di iniziare il primo sprint. 
 
  
